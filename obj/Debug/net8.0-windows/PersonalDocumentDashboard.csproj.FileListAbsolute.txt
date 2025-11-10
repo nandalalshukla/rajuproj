@@ -1,0 +1,14 @@
+D:\Nandu Codes\PersonalDocumentDashboard\bin\Debug\net8.0-windows\PersonalDocumentDashboard.exe
+D:\Nandu Codes\PersonalDocumentDashboard\bin\Debug\net8.0-windows\PersonalDocumentDashboard.deps.json
+D:\Nandu Codes\PersonalDocumentDashboard\bin\Debug\net8.0-windows\PersonalDocumentDashboard.runtimeconfig.json
+D:\Nandu Codes\PersonalDocumentDashboard\bin\Debug\net8.0-windows\PersonalDocumentDashboard.dll
+D:\Nandu Codes\PersonalDocumentDashboard\bin\Debug\net8.0-windows\PersonalDocumentDashboard.pdb
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.AssemblyInfoInputs.cache
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.AssemblyInfo.cs
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.csproj.CoreCompileInputs.cache
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.dll
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\refint\PersonalDocumentDashboard.dll
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.pdb
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\PersonalDocumentDashboard.genruntimeconfig.cache
+D:\Nandu Codes\PersonalDocumentDashboard\obj\Debug\net8.0-windows\ref\PersonalDocumentDashboard.dll
